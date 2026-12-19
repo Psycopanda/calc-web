@@ -1,0 +1,41 @@
+<!-- maj 2026-12-19 02:04:43 -->
+# AGENT.md — calc-web
+
+## Objectif
+Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la pousser sur GitHub.
+
+## État
+- Phase : en cours (étape 5/60)
+- Exécution OK : oui
+- Git : aucun commit
+- Dernière action : run_bash
+
+## Plan
+- [ ] 1. Étape 1 : dans le workspace, créer le dossier `calc-web` et initialiser un dépôt git (`git init -b main`).
+- [ ] 2. Étape 2 : écrire `index.html` — grille de boutons (0-9, +, -, ×, ÷, =, C, .) et un écran d'affichage unique.
+- [ ] 3. Étape 3 : écrire `style.css` — grille CSS 4 colonnes, boutons lisibles, thème sombre simple, responsive mobile.
+- [ ] 4. Étape 4 : écrire `app.js` — logique d'état `current`, `operator`, `previous`, gestion des chaînes d'opérations, division par zéro, `C` pour reset ; zéro eval, zéro dépendance.
+- [ ] 5. Étape 5 : écrire `README.md` avec description et lien GitHub Pages.
+- [ ] 6. Étape 6 : commit initial sur `main`.
+- [ ] 7. Étape 7 : créer le dépôt distant via `gh repo create calc-web --public --source=. --remote=origin --push` (si `gh` absent, afficher la commande manuelle et s'arrêter).
+- [ ] 8. Étape 8 : activer GitHub Pages sur la branche `main`/racine (ou indiquer la procédure) et vérifier l'URL publique.
+
+## Fichiers modifiés
+- calc-web/index.html
+- calc-web/style.css
+- calc-web/app.js
+- calc-web/README.md
+
+## Derniers événements
+- [02:04] Modifié : index.html
+- [02:04] Modifié : style.css
+- [02:04] Modifié : app.js
+- [02:04] Modifié : app.js
+- [02:04] Modifié : README.md
+- [02:04] Exécution OK : cd calc-web && (command -v node >/dev/nu
+- [02:04] Exécution OK : for b in node nodejs deno bun qjs js d8 
+- [02:04] Exécution OK : cd calc-web && python3 - <<'py'
+import r
+
+## Notes durables
+- (vide)

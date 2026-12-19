@@ -1,0 +1,4 @@
+_telegram_inbox/
+.env
+__pycache__/
+.venv/

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Calculatrice">
+    <output id="display" class="display" aria-live="polite">0</output>
+    <div id="history" class="history" aria-hidden="true">&nbsp;</div>
+
+    <div class="keys">
+      <button type="button" class="key key--fn" data-action="clear">C</button>
+      <button type="button" class="key key--fn" data-action="backspace">⌫</button>
+      <button type="button" class="key key--fn" data-action="percent">%</button>
+      <button type="button" class="key key--op" data-operator="÷">÷</button>
+
+      <button type="button" class="key" data-digit="7">7</button>
+      <button type="button" class="key" data-digit="8">8</button>
+      <button type="button" class="key" data-digit="9">9</button>
+      <button type="button" class="key key--op" data-operator="×">×</button>
+
+      <button type="button" class="key" data-digit="4">4</button>
+      <button type="button" class="key" data-digit="5">5</button>
+      <button type="button" class="key" data-digit="6">6</button>
+      <button type="button" class="key key--op" data-operator="−">−</button>
+
+      <button type="button" class="key" data-digit="1">1</button>
+      <button type="button" class="key" data-digit="2">2</button>
+      <button type="button" class="key" data-digit="3">3</button>
+      <button type="button" class="key key--op" data-operator="+">+</button>
+
+      <button type="button" class="key key--fn" data-action="negate">±</button>
+      <button type="button" class="key" data-digit="0">0</button>
+      <button type="button" class="key" data-digit=".">,</button>
+      <button type="button" class="key key--eq" data-action="equals">=</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
