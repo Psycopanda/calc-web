@@ -31,3 +31,18 @@ GitHub Pages : https://psycopanda.github.io/calc-web/
 | `index.html` | Structure : écran, historique, grille de touches |
 | `style.css` | Thème sombre, grille 4 colonnes, responsive |
 | `app.js` | Machine à états (`current`, `previous`, `operator`, `overwrite`, `error`) |
+| `tests/mini-dom.js` | Stub DOM minimal (aucune dépendance) pour exécuter `app.js` hors navigateur |
+| `tests/app.test.js` | 47 vérifications fonctionnelles (clics, clavier, erreurs, formats) |
+
+## Tests
+
+Aucune dépendance à installer : les tests tournent avec Node seul et exécutent réellement `app.js`
+via un mini-DOM construit à partir de `index.html`.
+
+```bash
+node tests/app.test.js
+# Tests exécutés : 47 | réussis : 47 | échecs : 0
+```
+
+Sur un Raspberry Pi sans `node` système : `apt install nodejs` (Debian 13 fournit Node 20)
+ou télécharger l'archive `node-v20.*-linux-arm64.tar.xz` et l'ajouter au `PATH`.
