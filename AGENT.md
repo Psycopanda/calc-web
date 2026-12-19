@@ -1,14 +1,14 @@
-<!-- maj 2026-12-19 02:05:37 -->
+<!-- maj 2026-12-19 02:06:30 -->
 # AGENT.md — calc-web
 
 ## Objectif
 Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la pousser sur GitHub.
 
 ## État
-- Phase : en cours (étape 9/60)
-- Exécution OK : oui
+- Phase : en cours (étape 12/60)
+- Exécution OK : non
 - Git : poussé (modifs locales non commitées)
-- Dernière action : run_bash
+- Dernière action : write_file
 
 ## Plan
 - [ ] 1. Étape 1 : dans le workspace, créer le dossier `calc-web` et initialiser un dépôt git (`git init -b main`).
@@ -25,10 +25,9 @@ Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la p
 - calc-web/style.css
 - calc-web/app.js
 - calc-web/README.md
+- calc-web/.github/workflows/pages.yml
 
 ## Derniers événements
-- [02:04] Modifié : app.js
-- [02:04] Modifié : app.js
 - [02:04] Modifié : README.md
 - [02:04] Exécution OK : cd calc-web && (command -v node >/dev/nu
 - [02:04] Exécution OK : for b in node nodejs deno bun qjs js d8 
@@ -36,6 +35,8 @@ Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la p
 import r
 - [02:04] Git push OK
 - [02:05] Modifié : README.md
+- [02:06] Git push détecté
+- [02:06] Modifié : pages.yml
 
 ## Notes durables
 - (vide)
