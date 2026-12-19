@@ -1,14 +1,14 @@
-<!-- maj 2026-12-19 02:09:55 -->
+<!-- maj 2026-12-19 02:10:00 -->
 # AGENT.md — calc-web
 
 ## Objectif
 Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la pousser sur GitHub.
 
 ## État
-- Phase : en cours (étape 37/60)
+- Phase : en cours (étape 40/60)
 - Exécution OK : oui
 - Git : poussé (modifs locales non commitées)
-- Dernière action : apply_multi_edits
+- Dernière action : edit_file
 
 ## Plan
 - [x] 1. Étape 1 : dans le workspace, créer le dossier `calc-web` et initialiser un dépôt git (`git init -b main`).
@@ -31,13 +31,15 @@ Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la p
 
 ## Derniers événements
 - [02:09] Modifié : app.test.js
-- [02:09] Modifié : app.test.js
 - [02:09] Exécution OK : cd /home/valou/desktop/projects/jarvis_w
 - [02:09] Exécution OK : which nodejs node deno bun qjs d8 python
 - [02:09] Exécution OK : cd /tmp && timeout 60 curl -ssil https:/
 - [02:09] Exécution OK : mkdir -p /tmp/nodeportable && cd /tmp/no
 - [02:09] Exécution OK : cd /home/valou/desktop/projects/jarvis_w
 - [02:09] Modifié : README.md
+- [02:09] Git push détecté
 
 ## Notes durables
-- (vide)
+- Tests : `node tests/app.test.js` (zéro dépendance, mini-DOM maison dans `tests/mini-dom.js`, construit depuis `index.html` pour détecter aussi les ruptures de câblage HTML↔JS).
+- Pas de `node` système sur le Pi et pas de `sudo` : Node 20 portable ARM64 décompressé dans `/tmp/nodeportable/node-v20.18.1-linux-arm64/bin` (à ajouter au `PATH` pour lancer les tests).
+- Ne pas ajouter de dépendance npm/CDN : la calculatrice reste 100 % vanilla, déployée par GitHub Actions (`pages.yml`), l'ancien build Pages « legacy » échouait.
