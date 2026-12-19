@@ -22,7 +22,7 @@ python3 -m http.server 8000
 
 ## Démo en ligne
 
-GitHub Pages : https://valou600.github.io/calc-web/
+GitHub Pages : https://psycopanda.github.io/calc-web/
 
 ## Structure
 

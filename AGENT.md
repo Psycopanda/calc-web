@@ -1,13 +1,13 @@
-<!-- maj 2026-12-19 02:04:43 -->
+<!-- maj 2026-12-19 02:05:37 -->
 # AGENT.md — calc-web
 
 ## Objectif
 Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la pousser sur GitHub.
 
 ## État
-- Phase : en cours (étape 5/60)
+- Phase : en cours (étape 9/60)
 - Exécution OK : oui
-- Git : aucun commit
+- Git : poussé (modifs locales non commitées)
 - Dernière action : run_bash
 
 ## Plan
@@ -27,8 +27,6 @@ Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la p
 - calc-web/README.md
 
 ## Derniers événements
-- [02:04] Modifié : index.html
-- [02:04] Modifié : style.css
 - [02:04] Modifié : app.js
 - [02:04] Modifié : app.js
 - [02:04] Modifié : README.md
@@ -36,6 +34,8 @@ Créer une calculatrice web très simple (HTML/CSS/JS, sans dépendance) et la p
 - [02:04] Exécution OK : for b in node nodejs deno bun qjs js d8 
 - [02:04] Exécution OK : cd calc-web && python3 - <<'py'
 import r
+- [02:04] Git push OK
+- [02:05] Modifié : README.md
 
 ## Notes durables
 - (vide)
